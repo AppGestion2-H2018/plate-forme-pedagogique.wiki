@@ -1,8 +1,8 @@
 # Structure de la table Utilisateur en format JSON.
 
 {
-* "id" : "",
-* "da" : 0,
+* "_id" : "",
+* "da" : 0,> 
 * "prenom" : "",
 * "nom" : "",
 * "courriel" : "",
