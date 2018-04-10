@@ -13,7 +13,12 @@
 * "role" : 0,
 * "motdepasse" : "",
 * "photo" : "",
-* "access_token": "",
+* "access_token": 
+{
+"remember_token": "",
+"token_type": "",
+"expires_in": 0,
+},
 
 }
 
