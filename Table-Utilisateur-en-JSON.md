@@ -23,3 +23,29 @@
 }
 
 **En cours de structuration. Des modifications sont à venir...**
+
+
+***
+# Exemple
+
+{
+* "_id" : "CEAFEADSAFREWT423543rdfEDEADA",
+* "da" : 1234567,
+* "prenom" : "Jean",
+* "nom" : "Marc",
+* "courriel" : "courriel@couriel.com",
+* "datedenaissance" : Date(),
+* "codepermanent" : "ABCD12345678",
+* "programme" : 5,
+* "sexe" : "homme",
+* "role" : 2,
+* "motdepasse" : "dwadDWER2432AdwdaWagr",
+* "photo" : "",
+* "access_token": 
+{
+"remember_token": "imSXTs2OqSrGWzsFQhIXziFCO3rF",
+"token_type": "bearer",
+"expires_in": 1209599,
+},
+
+}
