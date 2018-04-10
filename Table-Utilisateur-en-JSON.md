@@ -13,6 +13,7 @@
 * "role" : 0,
 * "motdepasse" : "",
 * "photo" : "",
+* "access_token": "",
 
 }
 
