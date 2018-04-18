@@ -1,3 +1,3 @@
 # Utilisateurs
-- /api/utilisateurs
-- /api/utilisateurs/recuperation 
+- api/utilisateurs/recuperation/sendmail
+
