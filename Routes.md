@@ -1,3 +1,4 @@
 # Utilisateurs
-- api/utilisateurs/recuperation/sendmail
+### api/utilisateurs/recuperation/sendmail
+Type : POST
 
