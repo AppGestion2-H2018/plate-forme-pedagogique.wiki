@@ -3,26 +3,26 @@
 
 
 ***
-> Indique si l'utilisateur est connecté avec conformité.
+> Obtient les nouveaux tokens pour se connecter avec un DA spécifique.
 
-> Retourne : Bool => Indique si il est connecté ou pas.
+> Retourne : Cookies de connexion.
 
-Auth::Check();
+/api/utilisateurs/auth/obtenir/:id
 
-
-***
-> Déconnecte l'utilisateur actuel de la page web.
-
-> Retourne : Bool => Indique si l'opération à été réussi.
-
-Auth::Disconnect();
 
 ***
-> Obtiens les informations sur l'utilisateur actuel.
+> Déconnecte l'utilisateur actuel du service.
 
-> Retourne : Utilisateur => Class objet de type Utilisateur.
+> Retourne : Cookies avec les données de connexions supprimé.
 
-Auth::User();
+/api/utilisateurs/auth/supprimer
+
+***
+> Obtiens les informations sur la connexion actuelle.
+
+> Retourne : JSON avec les données de connexion.
+
+/api/utilisateurs/auth/afficher
 
 
 **La liste des commandes Auth n'est pas complète. Des changements sont à prévoir.**
