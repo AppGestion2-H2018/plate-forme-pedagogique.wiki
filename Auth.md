@@ -24,7 +24,7 @@ access_token: {
 La connexion à été effectué avec succès.
 
 ### Code 2
-Le numéro de DA ou le mot de passe n\'est pas valide.
+Le numéro de DA ou le mot de passe n'est pas valide.
 
 ### Code 3
 Une erreur interne est survenue, veuillez réessayer plus tard.
