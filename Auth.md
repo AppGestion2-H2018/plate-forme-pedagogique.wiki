@@ -1,6 +1,7 @@
 # Gestion des accès avec Auth
 ## Tokens
 > Format de token utilisé par l'API et la BD.
+
 {
 
 access_token: {
