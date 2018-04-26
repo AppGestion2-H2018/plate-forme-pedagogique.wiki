@@ -1,24 +1,24 @@
 # Structure de la table Utilisateur en format JSON.
 
 {
-* "_id" : "",
-* "da" : 0,
-* "prenom" : "",
-* "nom" : "",
-* "courriel" : "",
+* "_id" : ObjectID,
+* "da" : String,
+* "prenom" : String,
+* "nom" : String,
+* "courriel" : String,
 * "datedenaissance" : Date(),
-* "codepermanent" : "",
-* "programme" : 0,
-* "sexe" : "",
-* "role" : 0,
-* "motdepasse" : "",
-* "photo" : "",
+* "codepermanent" : String,
+* "programme" : ObjectID,
+* "sexe" : String,
+* "role" : ObjectID,
+* "motdepasse" : String,
+* "photo" : String,
 * "access_token": 
 {
-"remember_token": "",
-"token_type": "",
-"expires_in": 0,
-"created_at": 1999-01-01,
+"remember_token": String,
+"token_type": String,
+"expires_in": Number,
+"created_at": ISODate(),
 },
 
 }
@@ -31,7 +31,7 @@
 
 {
 * "_id" : "CEAFEADSAFREWT423543rdfEDEADA",
-* "da" : 1234567,
+* "da" : "1234567",
 * "prenom" : "Jean",
 * "nom" : "Marc",
 * "courriel" : "courriel@couriel.com",
