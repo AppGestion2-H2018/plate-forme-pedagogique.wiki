@@ -4,15 +4,15 @@
 {
 
 access_token: {
-* remember_token: valeur,
-* token_type: valeur,
-* expires_in: valeur,
-* created_at: valeur
+* remember_token: String,
+* token_type: String,
+* expires_in: Number,
+* created_at: ISODate
     }
 
 }
 
 ## Cookies
 > Les cookies sont automatiquement géré par le app.component et l'API Auth.
-* auth_da : valeur
-* auth_token : valeur
+* auth_da : String
+* auth_token : String
