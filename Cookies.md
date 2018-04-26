@@ -8,6 +8,11 @@ Les Cookies sont utilisé pour conserver les informations de connexion pour rest
 
 ## Comment obtenir les Cookies
 ### Dans l'API
-req.cookies.auth_da;
+> Pour obtenir le DA
+
+`req.cookies.auth_da;`
+> Pour obtenir le token
+
+`req.cookies.auth_token;`
 
 ### Dans Angular
