@@ -1,4 +1,4 @@
-# Les Cookies
+# Informations de connexion
 ## Fonctionnement et utilité dans le projet
 Les Cookies sont utilisé pour conserver les informations de connexion pour rester connecter au service de l'API.
 
