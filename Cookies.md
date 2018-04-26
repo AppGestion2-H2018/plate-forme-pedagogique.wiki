@@ -16,3 +16,9 @@ Les Cookies sont utilisé pour conserver les informations de connexion pour rest
 `req.cookies.auth_token;`
 
 ### Dans Angular
+> Pour obtenir le DA
+
+`À venir....`
+> Pour obtenir le token
+
+`À venir....`
