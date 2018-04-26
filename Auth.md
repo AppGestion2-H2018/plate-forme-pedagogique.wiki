@@ -18,3 +18,13 @@ access_token: {
 > Les cookies sont automatiquement géré par le app.component et l'API Auth.
 * auth_da : String
 * auth_token : String
+
+## Codes login
+### Code 1
+La connexion à été effectué avec succès.
+
+### Code 2
+Le numéro de DA ou le mot de passe n'est pas valide.
+
+### Code 3
+Une erreur interne est survenue, veuillez réessayer plus tard.
