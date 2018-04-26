@@ -20,6 +20,10 @@ access_token: {
 * auth_token : String
 
 ## Codes login
+
+## Code 0
+default
+
 ### Code 1
 La connexion à été effectué avec succès.
 
