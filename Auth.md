@@ -1,28 +1,18 @@
 # Gestion des accès avec Auth
-## Liste des fonctions pour les informations de l'utilisateur et des accès.
+## Tokens
+> Format de token utilisé par l'API et la BD.
+{
 
+access_token: {
+* remember_token: valeur,
+* token_type: valeur,
+* expires_in: valeur,
+* created_at: valeur
+    }
 
-***
-> Obtient les nouveaux tokens pour se connecter avec un DA spécifique.
+}
 
-> Retourne : Cookies de connexion.
-
-/api/utilisateurs/auth/obtenir/:id
-
-
-***
-> Déconnecte l'utilisateur actuel du service.
-
-> Retourne : Cookies avec les données de connexions supprimé.
-
-/api/utilisateurs/auth/supprimer
-
-***
-> Obtiens les informations sur la connexion actuelle.
-
-> Retourne : JSON avec les données de connexion.
-
-/api/utilisateurs/auth/afficher
-
-
-**La liste des commandes Auth n'est pas complète. Des changements sont à prévoir.**
+## Cookies
+> Les cookies sont automatiquement géré par le app.component et l'API Auth.
+* auth_da : valeur
+* auth_token : valeur
