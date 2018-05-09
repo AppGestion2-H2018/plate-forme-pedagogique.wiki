@@ -10,15 +10,18 @@ Les Cookies sont utilisé pour conserver les informations de connexion pour rest
 ### Dans l'API
 > Pour obtenir le DA
 
-`req.cookies.auth_da;`
+`req.headers['auth_da'];`
 > Pour obtenir le token
 
-`req.cookies.auth_token;`
+`req.headers['auth_token'];`
 
 ### Dans Angular
+Il faut mettre dans le constructeur du composante:
+`constructor(private cookieService: CookieService){}`
+
 > Pour obtenir le DA
 
-`À venir....`
+`this.cookieService.get('auth_da');`
 > Pour obtenir le token
 
-`À venir....`
+`this.cookieService.get('auth_token');`
